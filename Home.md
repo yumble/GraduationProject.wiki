@@ -1,8 +1,10 @@
 # System Requirement
 
 
-* SFR-001 | iOS 앱에서 LiDAR 센서를 통해 실내를 point cloud 형식으로 측정하는 기능
-* SFR-002 | iOS 앱에서 위치정보(GPS 등)을 측정하는 기능
+* SFR-001 
+** iOS 앱에서 LiDAR 센서를 통해 실내를 point cloud 형식으로 측정하는 기능
+* SFR-002
+** iOS 앱에서 위치정보(GPS 등)을 측정하는 기능
 * SFR-003 | iOS 앱에서 서버로 LiDAR 데이터와 위치정보(GPS 등)를 전송하는 기능
 * SFR-004 | 서버에서 iOS 앱으로부터 수신한 LiDAR 데이터를 수신받는 기능
 * SFR-005 | 서버에서 수신받은 LiDAR 데이터를 보정 및 병합하는 기능
